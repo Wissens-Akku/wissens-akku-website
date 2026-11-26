@@ -21,6 +21,42 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://wissens-akku.com/episode/alltagsgegenstaende-62-brotdose-und-die-schuessel-die-durchs-wohnzimmer-flog.html</loc>
+    <lastmod>2026-11-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://wissens-akku.com/episode/ki-erklaert-sport-14-warum-sit-ups-dein-bauchfett-nicht-schmelzen.html</loc>
+    <lastmod>2026-11-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://wissens-akku.com/episode/alltagsgegenstaende-61-fernseher-und-die-erfinderkette-hinter-dem-bildschirm.html</loc>
+    <lastmod>2026-11-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://wissens-akku.com/episode/psychologie-ki-erklaert-41-der-doorway-effekt-warum-dir-im-nebenzimmer-entfaellt-was-du-wolltest.html</loc>
+    <lastmod>2026-11-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://wissens-akku.com/episode/alltagsgegenstaende-60-warum-dein-wasserkocher-nicht-auf-100-grad-wartet.html</loc>
+    <lastmod>2026-11-11</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://wissens-akku.com/episode/supplements-81-backpulver-fuer-die-muskeln-was-natron-vor-dem-training-bringt.html</loc>
+    <lastmod>2026-11-10</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://wissens-akku.com/episode/alltagsgegenstaende-59-warum-im-bleistift-nie-blei-steckte.html</loc>
     <lastmod>2026-11-04</lastmod>
     <changefreq>monthly</changefreq>
@@ -1898,12 +1934,17 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://wissens-akku.com/kategorie/supplements.html</loc>
+    <loc>https://wissens-akku.com/kategorie/ki-erklaert-sport.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
     <loc>https://wissens-akku.com/kategorie/psychologie-ki-erklaert.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://wissens-akku.com/kategorie/supplements.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -1914,11 +1955,6 @@
   </url>
   <url>
     <loc>https://wissens-akku.com/kategorie/ernaehrung.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://wissens-akku.com/kategorie/ki-erklaert-sport.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
