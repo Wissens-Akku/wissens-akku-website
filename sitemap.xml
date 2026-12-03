@@ -21,6 +21,24 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://wissens-akku.com/episode/alltagsgegenstaende-63-lichterkette-und-der-baum-der-sich-drehte.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://wissens-akku.com/episode/gesundheit-14-wie-lang-darf-dein-mittagsschlaf-sein.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://wissens-akku.com/episode/persoenliches-25-ai-act-neue-ki-stimmen-und-mein-14-augen-system.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://wissens-akku.com/episode/alltagsgegenstaende-62-brotdose-und-die-schuessel-die-durchs-wohnzimmer-flog.html</loc>
     <lastmod>2026-11-25</lastmod>
     <changefreq>monthly</changefreq>
@@ -1934,6 +1952,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://wissens-akku.com/kategorie/gesundheit.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://wissens-akku.com/kategorie/persoenliches.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://wissens-akku.com/kategorie/ki-erklaert-sport.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1959,17 +1987,7 @@
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://wissens-akku.com/kategorie/gesundheit.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
     <loc>https://wissens-akku.com/kategorie/ki-erklaert-hormone.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://wissens-akku.com/kategorie/persoenliches.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
