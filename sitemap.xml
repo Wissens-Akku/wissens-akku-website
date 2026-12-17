@@ -21,6 +21,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://wissens-akku.com/episode/alltagsgegenstaende-65-schneekugel-warum-schnee-im-glas-so-schwer-ist.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://wissens-akku.com/episode/ki-erklaert-sport-15-verbrennt-nuechtern-cardio-wirklich-mehr-fett.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://wissens-akku.com/episode/alltagsgegenstaende-64-nussknacker-und-der-holzkoenig-aus-dem-erzgebirge.html</loc>
     <lastmod>2026-12-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -1964,6 +1976,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://wissens-akku.com/kategorie/ki-erklaert-sport.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://wissens-akku.com/kategorie/psychologie-ki-erklaert.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -1975,11 +1992,6 @@
   </url>
   <url>
     <loc>https://wissens-akku.com/kategorie/persoenliches.html</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://wissens-akku.com/kategorie/ki-erklaert-sport.html</loc>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
